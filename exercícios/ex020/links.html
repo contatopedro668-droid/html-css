@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+
+    /* SELETORES PERSONALIZADOS
+        #  = id
+        .  = class
+        :  = pseudo-class
+        :: = pseudo-element
+        >  = children
+    */
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            color: red;
+            font-weight: bold;
+        }
+        a:visited {
+            color: darkred;
+        }
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+        
+        a:active {
+            color: blue;
+        }
+
+        .especial {
+            background-color: rgb(255, 129, 129);
+        }
+
+        .especial::before {
+            content: ' ⇒ ';
+            color: darkblue;
+        }
+
+        .especial::after {
+            content: ' ⇐ ';
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>PERSONALIZANDO LINKS</h1>
+    <ul>
+        <li><a href="https://github.com/gustavoguanabara/html-css/blob/master/aulas-pdf/15%20-Seletores%20personalizados.pdf" target="_blank">Repositório GitHub </a></li>
+        <li><a href="https://youtu.be/qtmJgRzDxGE?si=9gjvBVU1LUKvjqEm" class="especial" target="_blank">Canal do Youtube </a></li>
+        <li><a href="https://www.cursoemvideo.com" class="especial" target="_blank">Site do CursoemVideo </a></li>
+    </ul>
+</body>
+</html>
